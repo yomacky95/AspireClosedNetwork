@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 40rem;
+  margin: 12vh auto 2rem;
+  padding: 0 1.5rem;
+}
+
+dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-block-end: 1px solid GrayText;
+}
+
+dd {
+  margin: 0;
+  font-weight: 600;
+}

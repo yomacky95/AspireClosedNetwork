@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AspireClosedNetwork.AppHost/AspireClosedNetwork.AppHost.csproj" />
+  <Project Path="AspireClosedNetwork.Server/AspireClosedNetwork.Server.csproj" />
+</Solution>
